@@ -5,7 +5,8 @@
   <meta charset="utf-8">
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <title>UBCO Aerospace | IMTC-506</title>
-  <link rel="shortcut icon" href="TemplateData/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="TemplateData/ubco-aerospace-arrow.ico">
+  <link rel="icon" type="image/png" href="TemplateData/ubco-aerospace-arrow.png">
   <link rel="stylesheet" href="TemplateData/style.css">
 </head>
 
@@ -59,11 +60,11 @@
     }
 
     var buildUrl = "Build";
-    var loaderUrl = buildUrl + "/V9.loader.js";
+    var loaderUrl = buildUrl + "/V10.loader.js";
     var config = {
-      dataUrl: buildUrl + "/V9.data.unityweb",
-      frameworkUrl: buildUrl + "/V9.framework.js.unityweb",
-      codeUrl: buildUrl + "/V9.wasm.unityweb",
+      dataUrl: buildUrl + "/V10.data.unityweb",
+      frameworkUrl: buildUrl + "/V10.framework.js.unityweb",
+      codeUrl: buildUrl + "/V10.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "DefaultCompany",
       productName: "IMTC-506",
@@ -110,7 +111,6 @@
       document.getElementsByTagName('head')[0].appendChild(meta);
       container.className = "unity-mobile";
       canvas.className = "unity-mobile";
-
     }
 
     loadingBar.style.display = "block";
